@@ -1,0 +1,6 @@
+{
+  "name": "Simple-Bansos",
+  "description": "Sistem Terpadu Monitoring & Pendaftaran Bantuan Sosial Terpercaya, Transparan, dan Adil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
